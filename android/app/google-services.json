@@ -1,0 +1,279 @@
+{
+  "project_info": {
+    "project_number": "605141412859",
+    "firebase_url": "https://orderapp-e9d8c-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "orderapp-e9d8c",
+    "storage_bucket": "orderapp-e9d8c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605141412859:android:b36f5acaa3917e24fbb95e",
+        "android_client_info": {
+          "package_name": "com.attendences.attendence_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9wm4bmAyY9IvSMkLiHl62dmgvGTs_hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "605141412859-pqjtejgmbcq4vfckbmba5ubp1931odut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthSuvidha"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605141412859:android:785225bd89954b93fbb95e",
+        "android_client_info": {
+          "package_name": "com.example.health_suvidha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605141412859-77ha65ou3sgok4f3rb3um0aebvpcll1e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.health_suvidha",
+            "certificate_hash": "cbc2afaedba8fb370459fb0e2d96b345e0f0f9f6"
+          }
+        },
+        {
+          "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9wm4bmAyY9IvSMkLiHl62dmgvGTs_hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "605141412859-pqjtejgmbcq4vfckbmba5ubp1931odut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthSuvidha"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605141412859:android:0f9381f1e1592eaefbb95e",
+        "android_client_info": {
+          "package_name": "com.example.notifications"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9wm4bmAyY9IvSMkLiHl62dmgvGTs_hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "605141412859-pqjtejgmbcq4vfckbmba5ubp1931odut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthSuvidha"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605141412859:android:0c7def57fbb8c2c6fbb95e",
+        "android_client_info": {
+          "package_name": "com.example.notify_rides"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605141412859-dmtjjkup87bqhvo5jligg5q158sckqin.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.notify_rides",
+            "certificate_hash": "833e538563604e2c955a775cb02789f6a936c6f2"
+          }
+        },
+        {
+          "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9wm4bmAyY9IvSMkLiHl62dmgvGTs_hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "605141412859-pqjtejgmbcq4vfckbmba5ubp1931odut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthSuvidha"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605141412859:android:44549b013ae57987fbb95e",
+        "android_client_info": {
+          "package_name": "com.example.orderapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9wm4bmAyY9IvSMkLiHl62dmgvGTs_hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "605141412859-pqjtejgmbcq4vfckbmba5ubp1931odut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthSuvidha"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605141412859:android:d74653d8e35e141bfbb95e",
+        "android_client_info": {
+          "package_name": "com.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9wm4bmAyY9IvSMkLiHl62dmgvGTs_hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "605141412859-pqjtejgmbcq4vfckbmba5ubp1931odut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthSuvidha"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605141412859:android:5c3e7295ef8fe068fbb95e",
+        "android_client_info": {
+          "package_name": "com.retrytech.chatter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt9wm4bmAyY9IvSMkLiHl62dmgvGTs_hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605141412859-pncjraisfshi4a3i8af5s9p45810pokr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "605141412859-pqjtejgmbcq4vfckbmba5ubp1931odut.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthSuvidha"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
