@@ -15,8 +15,8 @@ class FirebaseNotificationManager {
   final FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin = FlutterLocalNotificationsPlugin();
 
   AndroidNotificationChannel channel = AndroidNotificationChannel(
-      'chatter', // id
-      'Chatter Notification', // title
+      'zingchat', // id
+      'ZingChat Notification', // title
       playSound: true,
       enableLights: true,
       enableVibration: true,

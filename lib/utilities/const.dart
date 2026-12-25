@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-const String appName = "Chatter";
+const String appName = "ZingChat";
 const String baseURL = "http://10.46.176.112:8000/";
 const String itemBaseURL = "";
 const String apiURL = "${baseURL}api/";
 const String termsURL = "${baseURL}termsOfUse";
 const String privacyURL = "${baseURL}privacyPolicy";
 const String helpURL = "http://10.46.176.112:8000/help";
-const String notificationTopic = "chatter"; // Do not change it
+const String notificationTopic = "zingchat"; // Must match backend NOTIFICATION_TOPIC
 
 const String revenuecatAppleApiKey = '';
 const String revenuecatAndroidApiKey = '';

@@ -1,3 +1,5 @@
+# ZingChat
+
 ## Update Info
 
 # Date: 26 Jan 2026
@@ -526,8 +528,8 @@ helping new startups financially.
 - base_controller.dart
 - block_user_controller.dart
 - blocklist_screen.dart
-- build.gradle [build](../chatter/android/app/build.gradle)
-- build.gradle [build](../chatter/android/build.gradle)
+- build.gradle [build](android/app/build.gradle)
+- build.gradle [build](android/build.gradle)
 - buttons.dart
 - camera_filters.dart
 - chat_card.dart
@@ -815,8 +817,8 @@ helping new startups financially.
 - audio_spaces_controller.dart
 - audio_spaces_screen.dart
 - banner_ad.dart
-- build.gradle [build](../chatter/android/app/build.gradle)
-- build.gradle [build](../chatter/android/build.gradle)
+- build.gradle [build](android/app/build.gradle)
+- build.gradle [build](android/build.gradle)
 - camera_filters.dart
 - capture_or_choose_sheet.dart
 - chat.dart

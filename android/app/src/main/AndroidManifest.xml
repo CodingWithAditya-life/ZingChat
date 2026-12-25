@@ -11,7 +11,7 @@
         android:enableOnBackInvokedCallback="true"
         android:extractNativeLibs="false"
         android:icon="@mipmap/ic_launcher"
-        android:label="Chatter"
+        android:label="ZingChat"
         android:usesCleartextTraffic="true">
 
         <activity
@@ -42,7 +42,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
 
-                <data android:scheme="chatter" />
+                <data android:scheme="zingchat" />
             </intent-filter>
 
             <intent-filter android:autoVerify="true">
@@ -52,7 +52,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data android:scheme="https" />
-                <data android:host="chatter.retrytech.site" />
+                <data android:host="bytevers.wuaze.com" />
 
             </intent-filter>
 
@@ -64,7 +64,7 @@
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_channel_id"
-            android:value="chatter" />
+            android:value="zingchat" />
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="ca-app-pub-3940256099942544~3347511713" />
